@@ -1,16 +1,23 @@
-## Hi there 👋
+# 👋 Silvia Piris — Piris Digital
 
-<!--
-**silviapiris/silviapiris** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Créatrice de sites web professionnels sans WordPress, basée en France.
 
-Here are some ideas to get you started:
+## 🛠 Stack
+- **Frameworks** : Astro · Next.js · React
+- **Styling** : Tailwind CSS
+- **Hosting** : Cloudflare Pages · Vercel
+- **CMS** : Decap CMS · headless
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## ✨ Mes engagements
+- Lighthouse 100/100 systématique
+- Conformité RGAA 4.1 AA
+- RGPD by design
+- Sécurité de niveau production (Mozilla Observatory A+)
+
+## 🌐 Mon site
+[pirisdigital.fr](https://pirisdigital.fr)
+
+## 💬 Contact
+- Mail : contact@pirisdigital.fr
+- LinkedIn : [silvia-piris-4167023a8](https://www.linkedin.com/in/silvia-piris-4167023a8/)
+- Malt : [silviapiris1](https://www.malt.fr/profile/silviapiris1)
